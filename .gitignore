@@ -1,1 +1,14 @@
-/target
+# Rust 빌드 산출물
+target/
+**/target/
+*.rs.bk
+*.pdb
+*.exe
+
+# 실행 산출물 (lib/src/main.rs 가 실행 시 만드는 출력 파일)
+output.txt
+
+# OS / 에디터
+.DS_Store
+.idea/
+.vscode/
