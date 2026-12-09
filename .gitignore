@@ -1,1 +1,11 @@
-/target
+# Rust 빌드 산출물
+target/
+**/target/
+*.rs.bk
+*.pdb
+*.exe
+
+# OS / 에디터
+.DS_Store
+.idea/
+.vscode/
